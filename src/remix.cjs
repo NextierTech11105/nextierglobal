@@ -23,21 +23,28 @@ module.exports = function remix(h) {
   // ───────────────────────────── the films: his favorites, by his own verdicts ─────────────────────────────
   const FLOW = "https://nextiertech11105.github.io/nextier-flow/";
   const FILMS = {
-    // 11-19 "the harness should be a video": harness-film.html, recorded to assets/harness.mp4 on the dev box.
-    harness: { name: "The Harness", line: "Repeatable, high-impact, personalized initial outreach.", page: "harness-film.html", mp4: "assets/harness.mp4", poster: "assets/harness-poster.jpg", local: true },
+    // 11-19 "the harness should be a video": harness-film.html, recorded to assets/intentional-outreach-harness-film.mp4 on the dev box.
+    harness: { name: "The Harness", line: "Repeatable, high-impact, personalized initial outreach.", page: "harness-film.html", mp4: "assets/intentional-outreach-harness-film.mp4", poster: "assets/harness-poster.jpg", local: true },
     data: { name: "Data Engine", page: "data-optimization-engine.html" }, //                       11-04 "BRO THIS IS FUCKING EPIC"
     campaign: { name: "Campaign Engine", page: "campaign-engine-run.html", phone: true }, //       11-03 "this execution story mode is savage"
     tour: { name: "Campaign Engine · The Tour", page: "campaign-engine-tour.html" }, //            11-20 "gpo": captions cut to plain words, no client names
     pipeline: { name: "Inbound Factory", page: "advisor-execution.html" }, //                      11-05 "LOVE IT" · renamed 11-19
-    comms: { name: "Communication OS", page: "communication-os.html", mp4: "media/communication-os.mp4", mobile: "media/communication-os-mobile.mp4" },
+    comms: { name: "Communication OS", page: "communication-os.html", mp4: "media/communication-os-30-days-of-sms-replies.mp4", mobile: "media/communication-os-30-days-of-sms-replies-vertical.mp4" },
     terminal: { name: "Deal Origination Terminal", page: "deal-origination-os.html" },
     bronx: { name: "The Bronx file", line: "In contract.", page: "bronx-file.html", mp4: "media/bronx-file.mp4", mobile: "media/bronx-file-mobile.mp4" }, // 11-17 "THIS IS FUCKING EPIC!!!"
-    windsor: { name: "New Windsor", line: "Accepted offer.", page: "new-windsor-deal.html", mp4: "media/new-windsor-deal.mp4" }, // 11-14 "LOVE IT"
+    windsor: { name: "New Windsor", line: "Accepted offer.", page: "new-windsor-deal.html", mp4: "media/new-windsor-deal-story-mode-real-execution.mp4" }, // 11-14 "LOVE IT"
     overview: { name: "Data Engine Overview", page: "data-engine-overview.html" }, //            10-26 "THAT IS A FUCKING EPIC" · "HOLY SHIT"
     notice: { name: "Notice Update · The Run", page: "notice-update-run.html" }, //            11-01 "EPIC FORMAT" · "NOW WE ARE TALKING BABY!!"
     nxtpost: { name: "NXTPOST · Story Mode", page: "nxtpost-story.html" }, //                   11-05 "FUCKING EPIC BROTHER!!!!"
     // Checked 11-19: visible text of each page and every frame has no client, firm or advisor name.
     // Left off: the 11-15 "mechanical" video (shows workspace names + home addresses), the 11-08 Digital Workforce cuts (files not on disk).
+  };
+  // Search data for the harness film, on harness.html. harness-film.html carries the same facts, typed in.
+  const HARNESS_VIDEO = {
+    "@type": "VideoObject", name: "The Intentional Outreach Harness",
+    description: "The Intentional Outreach Harness as a film: Wizard → Configuration → Execution → Origination. Agnostic, wizard-configured, human-governed.",
+    thumbnailUrl: `${SITE}/${FILMS.harness.poster}`, contentUrl: `${SITE}/${FILMS.harness.mp4}`,
+    uploadDate: "2026-11-19T16:24:01-05:00", duration: "PT1M48S", publisher: ORG,
   };
   const film = (k) => {
     const f = FILMS[k];
@@ -1251,6 +1258,7 @@ ${L("plans.html", "Plans", "Plug In & Execute, Own the Build, Execution as a Ser
 </section>
 
 <section class="sec" id="film">${film("harness")}</section>
+${ld([HARNESS_VIDEO])}
 
 <section class="sec" id="map">
 <h2>The map</h2>
