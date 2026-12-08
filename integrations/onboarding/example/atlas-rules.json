@@ -1,0 +1,56 @@
+{
+  "tenant": "example-tenant",
+  "scope": "This tenant only. Nothing of this tenant's appears in another tenant's queries, lists or reports, and nothing of another tenant's appears here.",
+  "approval": "Atlas prepares. The owner approves before anything is sent, posted or paid for.",
+  "triage": {
+    "tag_every_item": "example-tenant"
+  },
+  "enrichment": {
+    "counties": [
+      "Queens",
+      "Kings"
+    ],
+    "states": [
+      "NY"
+    ],
+    "relatives": "Mark each relative \"Facebook friend match\" or \"not found in friends\". The connector sees friends only: never claim a full search.",
+    "mismatches": "Flag them. Never overwrite a source value."
+  },
+  "content": {
+    "accounts": [
+      {
+        "platform": "instagram",
+        "handle": "examplerealty"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Example Realty"
+      }
+    ],
+    "cadence": [
+      {
+        "day": "Monday",
+        "pillar": "deal story"
+      },
+      {
+        "day": "Wednesday",
+        "pillar": "owner education"
+      },
+      {
+        "day": "Friday",
+        "pillar": "market signal"
+      }
+    ],
+    "status": "Every post is prepared and scheduled as a draft. Nothing goes live until the owner presses publish.",
+    "hand_raises": "Every comment or message that raises a hand is caught the same hour and put in front of the owner with a drafted reply. If a channel cannot be read, say so: never report it as quiet.",
+    "banned_words": [
+      "free"
+    ],
+    "squeeze": "Every asset becomes its full set of drafts (see content/map.json). An asset with no drafts is reported as unused."
+  },
+  "never": [
+    "send a text, post, or spend money without the owner's approval",
+    "pick who gets contacted",
+    "report a channel that cannot be read as having no activity"
+  ]
+}

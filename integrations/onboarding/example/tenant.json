@@ -1,0 +1,65 @@
+{
+  "tenant": "example-tenant",
+  "workspace": "Example Realty",
+  "owner": "Pat Example",
+  "capacity": "agent",
+  "leadSource": "lake",
+  "enrichment": {
+    "counties": [
+      "Queens",
+      "Kings"
+    ],
+    "states": [
+      "NY"
+    ]
+  },
+  "signalhouse": {
+    "keyEnv": "SIGNALHOUSE_API_KEY_EXAMPLE_TENANT",
+    "groupId": "",
+    "subgroupId": "",
+    "campaignId": "",
+    "senderNumbers": [
+      "15550100001"
+    ],
+    "sends": "off"
+  },
+  "lake": {
+    "database": "example_tenant_lake",
+    "role": "example_tenant_atlas",
+    "urlEnv": "LAKE_URL_EXAMPLE_TENANT",
+    "isolationProof": null
+  },
+  "outreach": {
+    "opener": "",
+    "senderName": "",
+    "company": "Example Realty"
+  },
+  "social": {
+    "accounts": [
+      {
+        "platform": "instagram",
+        "handle": "examplerealty"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Example Realty"
+      }
+    ],
+    "cadence": [
+      {
+        "day": "Monday",
+        "pillar": "deal story"
+      },
+      {
+        "day": "Wednesday",
+        "pillar": "owner education"
+      },
+      {
+        "day": "Friday",
+        "pillar": "market signal"
+      }
+    ],
+    "publish": "owner"
+  },
+  "onboarded": "2026-01-02T00:00:00.000Z"
+}
