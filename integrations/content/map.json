@@ -1,0 +1,15 @@
+{
+  "note": "One asset becomes many drafts. Every item this produces is a draft: the owner approves before anything is posted.",
+  "derivatives": {
+    "podcast": ["clip", "quote", "reel-script", "post"],
+    "video": ["still", "caption", "short"],
+    "document": ["post", "carousel", "checklist"],
+    "space": ["clip", "quote", "post"],
+    "image": ["post", "carousel"]
+  },
+  "pillars": {
+    "deal-story": "Monday",
+    "owner-education": "Wednesday",
+    "market-signal": "Friday"
+  }
+}
