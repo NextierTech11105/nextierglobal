@@ -1,0 +1,5 @@
+tenants-local/
+.atlas/
+*.env
+.env*
+node_modules/
